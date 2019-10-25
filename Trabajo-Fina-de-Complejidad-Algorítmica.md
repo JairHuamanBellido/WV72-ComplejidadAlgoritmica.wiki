@@ -12,18 +12,58 @@ Canaval Sánchez, Luis Martín
 
 
 
-
-***
-
 ## 1. Introducción
 A lo largo de los años se han planteado diversos problemas de programación que están ligados a la realidad, y así resolverlos mediante algoritmos y resolver estos problemas. Uno de estos es el empaquetamiento en 3 dimensiones el cual se aplica en diversas circunstancias. En los últimos años se ha observado un creciente interés en la automatización de almacenes, incluido el embalaje de robots totalmente automático.  Actualmente la práctica en las organizaciones deja la responsabilidad de la selección y embalaje de contenedores a la intuición del trabajador humano, esto se debe a los horarios exigentes, los trabajadores no pueden emplear mucha previsión en el proceso de empaque y son reacios a volver a empacar. Esto comúnmente resulta en contenedores de gran tamaño que generan desperdicio y altos costos de envío. Se podrían elegir mejores contenedores y planes de embalaje utilizando algoritmos automatizados, ya sea que el embalaje sea realizado por humanos o robots. Los problemas que implican la colocación de objetos dentro de un contenedor o un conjunto de contenedores generalmente se denominan problemas de corte y empaquetamiento. Por ello se plantean distintos algoritmos de corte y empaquetamiento que sirven para minimizar el espacio y costos al momento de posicionar estas estructuras en un contenedor de mayor volumen. 
 
-***
-***
+
 
 ## 2. Indice
-* 3. Objetivo del estudiante
-* 4. Estado del arte
+3. Objetivo del estudiante
+4. Estado del arte
 
-***
-***
+
+## 3. Objetivo del estudiante
+
+* Diseñar algoritmos eficientes para la resolución del problema planteado
+* Implementar algoritmos tomando en cuenta el tiempo de ejecución de mismo
+* Alcanzar los logros propuestos por ABET
+* Realizar pruebas a los algoritmos propuestos, para saber cuál es el más eficiente entre ellos 
+* Calcular la complejidad de los algoritmos planteados complejidad.
+
+
+## 4. Estado del Arte
+### 4.1 Fuerza Bruta:
+Los algoritmos de Fuerza Bruta son capaces de encontrar la solución a cualquier
+problema por complicado que sea. Su fundamento es muy simple, probar todas las
+posibles combinaciones, recorrer todos los caminos hasta dar con la situación que
+es igual que la solución
+Los algoritmos de Fuerza Bruta son capaces de encontrar la solución a cualquier problema por complicado que sea. Su fundamento es muy simple, probar todas las posibles combinaciones, recorrer todos los caminos hasta dar con la situación que es igual que la solución. La búsqueda por fuerza bruta es sencilla de implementar y, siempre que exista, encuentra una solución. Sin embargo, su coste de ejecución es proporcional al número de soluciones candidatas, el cual es exponencialmente proporcional al tamaño   del   problema. Es un método utilizado también cuando es más importante una implementación sencilla que una mayor rapidez.
+
+### 4.1.1 Características:
+* Es el algoritmo más simple posible.
+* Consiste en probar todas las posibles posiciones del patrón en el texto.
+* Requiere espacio constante.
+
+### 4.1.2 Lógica:
+* Se sitúa el patrón en la primera posición, y se compara posición por posición hasta encontrar un fallo o llegar al final del patrón.
+* Se pasa a la siguiente posición y se repite el proceso.
+* El proceso finaliza al alcanzar la colococación de todos los cubos dentro del 
+
+### 4.1.3 Ventajas y Desventajas
+Esta técnica es la base de los algoritmos eficientes para resolver un tipo de problema ya que como mencionamos anteriormente este método tiene ventajas y desventajas
+
+**Ventajas**
+* Es un algoritmo simple
+* Es la más simple y busca en todo el espacio de solución.
+* Enumera todos los posibles candidatos para la solución.
+* Encuentra una solución
+
+**Desventajas**
+* Depende de N el número de N posiciones a compararse y por ende el tiempo de ejecución 
+* Requiere un determinado espacio
+* Recorre todas las comparaciones de un elemento a verificarse.
+
+
+
+
+
