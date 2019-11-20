@@ -63,6 +63,9 @@ Esta técnica es la base de los algoritmos eficientes para resolver un tipo de p
 * Requiere un determinado espacio
 * Recorre todas las comparaciones de un elemento a verificarse.
 
+###5. Aporte
+
+
 
 
 
