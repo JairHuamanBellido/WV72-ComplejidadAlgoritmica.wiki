@@ -180,7 +180,7 @@ Pseucódigo
 `
 ### 7. Validación de Resultados y Discusión
 
-La siguiente tiene como resultado de tiempo de ejecución de 0.7 ms por ordenar 18 cubos en un contenedor de 20 x 20 x 20
+La siguiente imagen tiene como resultado de tiempo de ejecución de 0.7 ms por ordenar 18 cubos en un contenedor de 20 x 20 x 20
 
 ![Prueba 1](https://github.com/JairHuamanBellido/WV72-ComplejidadAlgoritmica/blob/master/GithubImages/Test1Algorithm.png)
 
@@ -190,15 +190,12 @@ La siguiente imagen tiene como resultado de tiempo de ejecucion de 1.3 ms por or
 
 ### 8. Conclusiones y Trabajos Futuros
 
+La solución propuesta beneficia al CPU por tener que consumir menos recursos para realizar el procesamiento del algoritmo ya que el gasto de energía es menor y esto contribuye a la economía de la persona y evitar sobrecargas la cual perjudica su ambiente de trabajo
 
 ### 9. Conclusiones
 
-
-### 10. Anexos
-
+En síntesis, para la elaboracion del algoritmo se empleó una búsqueda de fuerza bruta ya que por cada posicionamiento de cubo se tiene que validar cual posición este disponible. En base a los resultados obtenidos durante la etapa de prueba, se recomienda usar un algoritmo mejor que fuerza bruta, ya que la desventaja de fuerza es
 
 
-
-### 11.Bibliografía
 
 
