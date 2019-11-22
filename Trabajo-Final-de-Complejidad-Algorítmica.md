@@ -68,6 +68,7 @@ El algoritmo creado tiene una complejidad de O(2n^2), es por que ello que la imp
 
 ### 6. Diseño de Aplicativo para pruebas
 
+* Pseucódigo
 
 
 
