@@ -69,8 +69,7 @@ El algoritmo creado tiene una complejidad de O(2n^2), es por que ello que la imp
 ### 6. Diseño de Aplicativo para pruebas
 
 * Pseucódigo
-
-Empezar:
+Empezar
 	wContainer =  null
 	hContainer = null
 	dContainer =  null
@@ -169,7 +168,6 @@ Empezar:
 		OrdernarCubosPorZ()
 
 		PosicionarCubos()
-
 
 
 ### 7. Validación de Resultados y Discusión
