@@ -6,7 +6,6 @@
 Canaval Sánchez, Luis Martín
 
 ### Alumnos
-* Ortiz Centeno, Luis Alberto
 * Huaman Bellido, Jair Orlando
 
 
@@ -181,7 +180,13 @@ Pseucódigo
 `
 ### 7. Validación de Resultados y Discusión
 
+La siguiente tiene como resultado de tiempo de ejecución de 0.7 ms por ordenar 18 cubos en un contenedor de 20 x 20 x 20
 
+![Prueba 1](https://github.com/JairHuamanBellido/WV72-ComplejidadAlgoritmica/blob/master/GithubImages/Test1Algorithm.png)
+
+La siguiente imagen tiene como resultado de tiempo de ejecucion de 1.3 ms por ordenar 78 cubos en un contenedor de 100 x 100 x 100
+
+![Prueba 2](https://github.com/JairHuamanBellido/WV72-ComplejidadAlgoritmica/blob/master/GithubImages/Test2Algorithm.png)
 
 ### 8. Conclusiones y Trabajos Futuros
 
