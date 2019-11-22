@@ -70,6 +70,105 @@ El algoritmo creado tiene una complejidad de O(2n^2), es por que ello que la imp
 
 * Pseucódigo
 
+Empezar:
+	wContainer =  null
+	hContainer = null
+	dContainer =  null
+
+	cubosArray [] = nul
+
+	Proceso IngresarDatos()
+
+		wContainer <- input
+		hContainer <- input
+		dContainer <- input
+
+		Si wContainer < 1 ||  hContainer < 1 || dContainer < 1
+			print "Las dimensiones tiene que ser mayor a 0"
+		Si no:
+			nTiposCubos <- input
+
+			Si nTiposCubos < 1
+				print "Tienes que elegir al menos un tipo de cubo"
+			Si no
+				nCubosTDeTipo <- input
+
+				Si nCubosTDeTipo < 1
+
+					print "Tienes que insertar al menos un cubo de tipo n"
+
+				Si no
+					wCube <- input
+					hCube <- input
+					dCube <- input
+
+					Si wCube < 0 || hCube || dCube
+						print "Los cubos deben tener dimensiones mayor a 1"
+					Si no
+						nuevoCubo.w <- wCube
+						nuevoCubo.h <- hCube
+						nuevoCubo.d <- dCube
+
+						cubosArray.añadir(nuevoCubo)
+
+	Funcion  OrdernarCubosPorAnchoPorProfundidad()
+
+		cubosArray.sort()
+
+	Funcion jumpLineZ(arrCubes, lastCubeTracked)
+		found = lastCubeTracked.d / 2 + lastCubeTracked.z
+
+		i = 0
+		
+		Mientras i<arrCubes.size()
+			Si lastCubeTracked.z < arrCubes[i].z
+				found = arrCubes[i].z + arrCubes[i].d / 2
+				Terminar
+
+		retornar found
+	
+
+	Funcion findSpaceUpLevel(arrCubes,lastCubeTracked)
+
+		newHeight = lastCubeTracked.y + (lastCubeTracked.h  / 2)
+		i = 0
+		Mientras i < arrCubes.size()
+			Si newHeight < arrCubes[i].y + lastCubeTracked.h / 2
+				newHeight = arrCubes[i].y + arrCubes[i].h / 2  
+
+	Funcion PosicionarCubos()
+		Tracker_x = -wContainer / 2
+		Tracker_z = -dContainer / 2
+		Tracker_y = 0
+
+		i = 0
+		
+		Mientras i < cubosArray.size()
+			
+			
+
+			Si Tracker_x +  cubosArray[i].w > wContainer / 2
+				Tracker_x = -wContainer / 2
+				Tracker_z = jumpLineZ(cubosArray,cubosArray[i])
+
+			Si Tracker_z >= dContainer / 2
+				Tracker_y = findSpaceUpLevel(cubosArray,cubosArray[i])
+				Tracker_y = Tracker_y + 0.1333
+				Tracker_x = -wContainer / 2
+				Tracker_z = -dContainer / 2
+
+			cubosArray[i].setPosition(Tracker_x + cubosArray[i].w/2, Tracker_y + cubosArray[i].h / 2, Tracker_d + cubosArray[i].d / 2)
+
+			Tracker_x = Tracker_x + cubosArray[i].w
+
+
+
+
+	Funcion Algoritmo()
+
+		OrdernarCubosPorZ()
+
+		PosicionarCubos()
 
 
 
