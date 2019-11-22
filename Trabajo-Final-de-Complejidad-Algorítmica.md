@@ -62,16 +62,16 @@ Esta técnica es la base de los algoritmos eficientes para resolver un tipo de p
 * Requiere un determinado espacio
 * Recorre todas las comparaciones de un elemento a verificarse.
 
-### 5. Aporte
+## 5. Aporte
 El algoritmo creado tiene una complejidad de O(2n^2), es por que ello que la importancia de hallar la complejidad es poder analizar el tiempo el cual el algoritmo tardará en ejecutarse llegando hasta su peor caso posible. Esto contribuye al rendimiento de un CPU, puesto que lo beneficia al hacer menor uso de sus recurso para encontrar la solución, asimismo la energía consumida es menor. Gracias al análisis de la complejidad el usuario podrá tomar las precauciones posibles para su computadora.
 
-### 6. Diseño de Aplicativo para pruebas
+## 6. Diseño de Aplicativo para pruebas
 
 Pseucódigo
 
-***
 
-` 
+
+ 
 
     Empezar
 
@@ -177,8 +177,8 @@ Pseucódigo
 			PosicionarCubos()
 	Terminar
 
-`
-### 7. Validación de Resultados y Discusión
+
+## 7. Validación de Resultados y Discusión
 
 La siguiente imagen tiene como resultado de tiempo de ejecución de 0.7 ms por ordenar 18 cubos en un contenedor de 20 x 20 x 20
 
@@ -188,11 +188,11 @@ La siguiente imagen tiene como resultado de tiempo de ejecucion de 1.3 ms por or
 
 ![Prueba 2](https://github.com/JairHuamanBellido/WV72-ComplejidadAlgoritmica/blob/master/GithubImages/Test2Algorithm.png)
 
-### 8. Conclusiones y Trabajos Futuros
+## 8. Conclusiones y Trabajos Futuros
 
 La solución propuesta beneficia al CPU por tener que consumir menos recursos para realizar el procesamiento del algoritmo ya que el gasto de energía es menor y esto contribuye a la economía de la persona y evitar sobrecargas la cual perjudica su ambiente de trabajo
 
-### 9. Conclusiones
+## 9. Conclusiones
 
 En síntesis, para la elaboracion del algoritmo se empleó una búsqueda de fuerza bruta ya que por cada posicionamiento de cubo se tiene que validar cual posición este disponible. En base a los resultados obtenidos durante la etapa de prueba, se recomienda usar un algoritmo mejor que fuerza bruta, ya que la desventaja de fuerza es
 
