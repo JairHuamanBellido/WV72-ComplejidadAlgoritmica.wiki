@@ -63,10 +63,30 @@ Esta técnica es la base de los algoritmos eficientes para resolver un tipo de p
 * Requiere un determinado espacio
 * Recorre todas las comparaciones de un elemento a verificarse.
 
-###5. Aporte
+### 5. Aporte
+El algoritmo creado tiene una complejidad de O(2n^2), es por que ello que la importancia de hallar la complejidad es poder analizar el tiempo el cual el algoritmo tardará en ejecutarse llegando hasta su peor caso posible. Esto contribuye al rendimiento de un CPU, puesto que lo beneficia al hacer menor uso de sus recurso para encontrar la solución, asimismo la energía consumida es menor. Gracias al análisis de la complejidad el usuario podrá tomar las precauciones posibles para su computadora.
+
+### 6. Diseño de Aplicativo para pruebas
 
 
 
 
+
+### 7. Validación de Resultados y Discusión
+
+
+
+### 8. Conclusiones y Trabajos Futuros
+
+
+### 9. Conclusiones
+
+
+### 10. Anexos
+
+
+
+
+### 11.Bibliografía
 
 
