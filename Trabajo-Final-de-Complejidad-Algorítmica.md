@@ -5,8 +5,8 @@
 ### Profesor
 Canaval Sánchez, Luis Martín
 
-### Alumnos
-* Huaman Bellido, Jair Orlando
+### Alumno
+Huaman Bellido, Jair Orlando
 
 
 
